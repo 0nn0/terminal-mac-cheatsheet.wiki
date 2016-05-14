@@ -1,1 +1,1 @@
-Welcome to the terminal-mac-cheatsheet wiki!
+Shortcuts have been moved from WIKI to readme files.
